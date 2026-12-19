@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chaimaktari.github.io/Portfolio/sitemap.xml

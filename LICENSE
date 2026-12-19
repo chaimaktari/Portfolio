@@ -1,0 +1,19 @@
+Copyright (c) 2026 Chaima KTARI. Tous droits réservés. All rights reserved.
+
+Ce dépôt contient la version publiée du portfolio de Chaima KTARI
+(https://chaimaktari.github.io/Portfolio/). Le code, les textes, les images,
+les vidéos, le CV et les diplômes qu'il contient sont la propriété de leur
+autrice. Aucune licence n'est accordée : toute copie, modification,
+redistribution ou réutilisation, totale ou partielle, est interdite sans
+autorisation écrite préalable.
+
+This repository contains the published build of Chaima KTARI's portfolio.
+No license is granted: copying, modifying, redistributing or reusing any part
+of it, including code, text, images, videos, résumé and diplomas, is
+prohibited without prior written permission.
+
+Composants tiers / Third-party components, under their own licenses:
+- Polices Manrope et Playfair Display : SIL Open Font License 1.1
+  (assets/fonts/OFL-Manrope.txt, assets/fonts/OFL-Playfair.txt)
+- GSAP et ScrollTrigger (assets/vendor/) : licence standard GreenSock
+  (https://gsap.com/standard-license)
